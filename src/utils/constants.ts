@@ -25,6 +25,16 @@ export const SOCIAL_LINKS = [
 
 export const PROJECTS = [
   {
+    id: 'feed',
+    title: 'Feed',
+    description: 'Your YouTube subscriptions, nothing else: sign in with Google and get a short feed of recent videos from the channels you follow. Filter channels, hide videos you\'ve watched and skip live streams, all with read-only access and everything stored in your browser.',
+    technologies: ['TypeScript', 'React', 'YouTube Data API', 'Google Identity Services', 'Cloudflare Workers'],
+    github: '',
+    demo: 'https://youtube.georgesheppard.dev',
+    featured: true,
+    year: 2026
+  },
+  {
     id: 'ledger',
     title: 'Ledger',
     description: 'A personal finance app with no backend: sign in with Google and your data lives in your own Google Sheet, read and written straight from the browser. Includes a demo mode on sample data, and can also open a ledger from a file on your device.',
