@@ -10,6 +10,10 @@ function Footer() {
           <p className="text-text-secondary text-xs font-light">
             {currentYear} {PERSONAL_INFO.name}
           </p>
+          <div className="flex gap-6 text-xs font-light">
+            <a href="/privacy">privacy</a>
+            <a href="/terms">terms</a>
+          </div>
         </div>
       </div>
     </footer>
